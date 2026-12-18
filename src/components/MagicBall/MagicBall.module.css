@@ -1,0 +1,135 @@
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fc7373;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.input {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+}
+
+.input:focus {
+  border-color: #4a90e2;
+}
+
+.askBtn {
+  padding: 10px 20px;
+  background: repeating-linear-gradient(
+    45deg,
+    #ff3b5c 0px,
+    #ff3b5c 20px,
+    #ffffff 20px,
+    #ffffff 40px
+  );
+    color: #4a90e2;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.askBtn:hover {
+  background: repeating-linear-gradient(
+    45deg,
+     #ffffff 0px,
+     #ffffff 20px,
+     #ff3b5c 20px,
+     #ff3b5c 40px
+  );
+}
+
+.prediction {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  padding: 20px;
+  background: none;
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+.ball {
+  width: 15rem;
+  height:  15rem;
+  border-radius: 50%;
+  border: 3px solid #333;
+  background:
+    radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.35) 18%, transparent 42%),
+    radial-gradient(circle at 72% 80%, rgba(255, 230, 109, 0.55) 0%, transparent 45%),
+    linear-gradient(135deg, #ff4d8d 0%, #ff7b54 52%, #7b61ff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  margin: 20px auto 0;
+}
+
+.ballText {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.error {
+  color: #d32f2f;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.inputScreen {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.resultScreen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.backBtn {
+  padding: 10px 20px;
+  background: transparent;
+  color: #4a90e2;
+  border: 1px solid #4a90e2;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.backBtn:hover {
+  background: repeating-linear-gradient(
+    45deg,
+     #ffffff 0px,
+     #ffffff 20px,
+     #ff3b5c 20px,
+     #ff3b5c 40px
+  );
+}
+
+h1 {
+    color: #ffffff;
+}
